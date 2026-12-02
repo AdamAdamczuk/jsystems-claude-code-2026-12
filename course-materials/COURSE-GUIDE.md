@@ -1,10 +1,10 @@
 ---
-course: COURSE-NAME
-organizer: COURSE-ORGANIZER
-organizer_logo: assets/brand/COURSE-ORGANIZER-LOGO.svg
+course: Claude Code - od zera do zespołu agentów AI
+organizer: JSystems
+organizer_logo: assets/brand/jsystems.svg
 logo_surface: light
 trainer: Łukasz Matuszewski
-hub: https://devpowers.com/szkolenia/COURSE-SITE/
+hub: https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/
 language: pl
 tools: [Claude Code, OpenAI Codex CLI, GitHub Copilot]
 ---
@@ -23,12 +23,12 @@ Mapa materiałów dla Ciebie i dla skilla `course-coach`. Poproś agenta w tym r
 | Chcę | Otwórz |
 |---|---|
 | zobaczyć, co doszło po każdym dniu | [README, sekcja UPDATES](../README.md) |
-| przejrzeć slajdy, prompty, ćwiczenia, checklisty i słownik | [materiały kursu](https://devpowers.com/szkolenia/COURSE-SITE/) |
+| przejrzeć slajdy, prompty, ćwiczenia, checklisty i słownik | [materiały kursu](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/) |
 | znaleźć pojęcia, narzędzia, badania i osoby do śledzenia | [Course INDEX](Course%20INDEX%20-%20AI%20in%20Programming.md) |
-| zdecydować, gdzie umieścić regułę, procedurę albo sekret | [harness checklist z tabelą decyzyjną](references/harness-checklist.md) i [checklisty online](https://devpowers.com/szkolenia/COURSE-SITE/checklisty.html#harness) |
+| zdecydować, gdzie umieścić regułę, procedurę albo sekret | [harness checklist z tabelą decyzyjną](references/harness-checklist.md) i [checklisty online](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/checklisty.html#harness) |
 | wdrożyć agentów w nowym lub istniejącym projekcie | [greenfield](references/greenfield-checklist.md), [brownfield](references/brownfield-checklist.md) |
 | zobaczyć cały proces od pomysłu do sprawdzonej zmiany | [mapa procesu](references/master-process.md) |
-| znaleźć odpowiedź na pytanie z kursu | [pytania i odpowiedzi](https://devpowers.com/szkolenia/COURSE-SITE/pytania.html) |
+| znaleźć odpowiedź na pytanie z kursu | [pytania i odpowiedzi](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/pytania.html) |
 
 ## Dni kursu
 

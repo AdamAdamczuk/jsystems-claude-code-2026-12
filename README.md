@@ -1,41 +1,35 @@
 # Claude Code - od zera do zespołu agentów AI (JSystems)
 
-**Materiały szkoleniowe: [devpowers.com/szkolenia/jsystems/claude-code-2026-10](https://devpowers.com/szkolenia/jsystems/claude-code-2026-10/)**
+**Materiały szkoleniowe: [devpowers.com/szkolenia/jsystems/claude-code-2026-12](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/)**
 
-- [Zakres i wszystkie materiały](https://devpowers.com/szkolenia/COURSE-SITE/index.html#prezentacje)
-- [Slajdy](https://devpowers.com/szkolenia/COURSE-SITE/index.html#prezentacje)
-- [Biblioteka promptów](https://devpowers.com/szkolenia/COURSE-SITE/prompty.html) · [Ćwiczenia](https://devpowers.com/szkolenia/COURSE-SITE/cwiczenia.html) · [Checklisty](https://devpowers.com/szkolenia/COURSE-SITE/checklisty.html) · [Słownik AI](https://devpowers.com/szkolenia/COURSE-SITE/slownik-ai.html)
-- [Wyniki ankiety przed szkoleniem](https://devpowers.com/szkolenia/COURSE-SITE/raport-przed.html) · [Odpowiedzi na pytania z kursu](https://devpowers.com/szkolenia/COURSE-SITE/pytania.html) (uzupełniamy po każdym dniu)
+- [Zakres i wszystkie materiały](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/index.html#prezentacje)
+- [Slajdy](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/index.html#prezentacje)
+- [Biblioteka promptów](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/prompty.html) · [Ćwiczenia](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/cwiczenia.html) · [Checklisty](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/checklisty.html) · [Słownik AI](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/slownik-ai.html)
+- [Wyniki ankiety przed szkoleniem](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/raport-przed.html) · [Odpowiedzi na pytania z kursu](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/pytania.html) (uzupełniamy po każdym dniu)
 
 
-Repozytorium uczestnika szkolenia COURSE-ORGANIZER (COURSE-DATES, online, COURSE-HOURS). Przerwy w godzinach COURSE-BREAKS. W czasie szkolenia (COURSE-DURATION) przechodzimy pełny cykl wytwarzania oprogramowania z agentami AI: od pomysłu i wymagań (PRD), przez decyzje architektoniczne (ADR), plan, implementację i testy, po code review, bezpieczeństwo i CI/CD.
+Repozytorium uczestnika szkolenia JSystems (2-4.12.2026, online, 09:00-16:00). Przerwy w godzinach 11:00-11:15, 13:00-13:30 i 14:30-14:45. W czasie szkolenia (3 dni) przechodzimy pełny cykl wytwarzania oprogramowania z agentami AI: od pomysłu i wymagań (PRD), przez decyzje architektoniczne (ADR), plan, implementację i testy, po code review, bezpieczeństwo i CI/CD.
 
-Głównym narzędziem warsztatu jest **Claude Code CLI** na przygotowanych maszynach Ubuntu Linux (8 GB RAM, 4 rdzenie). Claude Desktop i Claude Code w przeglądarce omawiamy jako pozostałe tryby pracy; Codex i Copilot służą wyłącznie porównaniom. Możesz pracować w swoim stosie (np. C# / .NET, Java, Python); przykład prowadzącego powstaje w TypeScript.
+Głównym narzędziem warsztatu jest **Claude Code CLI** na przygotowanych maszynach Windows Server 2025 (8 vCPU, 16 GB RAM, PowerShell 7). Claude Desktop i Claude Code w przeglądarce omawiamy jako pozostałe tryby pracy; Codex i Copilot służą wyłącznie porównaniom. Możesz pracować w swoim stosie (np. Java, C# / .NET, Python, SQL); przykład prowadzącego powstaje w TypeScript.
 
 Głównym projektem jest **AI Chat**: backend TypeScript z Vercel AI SDK, streaming odpowiedzi i frontend React z `useChat`, rozwijany według PRD uzgodnionego podczas zajęć. Możesz też pracować nad własnym pomysłem, stosując ten sam proces. Po PRD omów architekturę i biblioteki, zapisz decyzje w ADR, ułóż plan i zależności zadań, a potem implementuj, testuj i przeglądaj zmiany przed utworzeniem PR. Przykładowy prompt PRD w `course-materials/` nie zastępuje dokumentu poprawionego z grupą.
 
-## Trzy dni pracy nad AI Chat
-
-1. 19.10: środowisko, tryby Claude Code, kontekst i instrukcje, PRD, ADR i szkielet AI Chat.
-2. 20.10: MCP, Skills, własne definicje `be-developer`, `fe-developer`, `qa-engineer`, TDD oraz integracja streamingu z UI.
-3. 21.10: praca równoległa w worktrees, testy E2E, review, Claude Code w chmurze i tryb `-p` w GitHub Actions.
-
-Zajęcia: 09:00-16:00 Europe/Warsaw, online przez Zoom. [Przygotowanie do zajęć](https://devpowers.com/szkolenia/jsystems/claude-code-2026-10/preflight.html). [Prompty AI Chat](https://devpowers.com/szkolenia/jsystems/claude-code-2026-10/prompty.html) zawierają pełne zadania. Przykłady specjalistów w [bibliotece konfiguracji](course-materials/agent-configs/claude/ai-chat-examples.md) są nieaktywne; własne definicje powstaną podczas modułu 2.3. Kod aplikacji, PRD i ADR tworzymy na zajęciach, nie są gotowym rozwiązaniem w tym repozytorium.
+Zajęcia: 09:00-16:00 czasu polskiego (Europe/Warsaw), online przez Zoom. [Przygotowanie do zajęć](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/preflight.html). [Prompty AI Chat](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/prompty.html) zawierają pełne zadania. Przykłady specjalistów w [bibliotece konfiguracji](course-materials/agent-configs/claude/ai-chat-examples.md) są nieaktywne; własne definicje powstaną podczas ćwiczenia z sub-agentami. Kod aplikacji, PRD i ADR tworzymy na zajęciach, nie są gotowym rozwiązaniem w tym repozytorium.
 
 ## Start na Windows
 
-Utwórz [własny fork na GitHubie](https://github.com/COURSE-REPO-OWNER/COURSE-REPO/fork). W swoim forku kliknij **Code**, wybierz **HTTPS** i skopiuj adres. Jeśli kurs nie korzysta z forków, użyj adresu repozytorium kursu. Otwórz PowerShell w katalogu, w którym chcesz trzymać projekt, i wykonuj kolejno po jednym poleceniu:
+Utwórz [własny fork na GitHubie](https://github.com/LucasMatuszewski/jsystems-claude-code-2026-12/fork). W swoim forku kliknij **Code**, wybierz **HTTPS** i skopiuj adres. Jeśli kurs nie korzysta z forków, użyj adresu repozytorium kursu. Otwórz PowerShell 7 w katalogu, w którym chcesz trzymać projekt (na maszynie kursowej najlepiej na dysku `D:`), i wykonuj kolejno po jednym poleceniu:
 
 ```powershell
 $forkUrl = Read-Host "Wklej adres HTTPS swojego forka"
 ```
 
 ```powershell
-git clone $forkUrl COURSE-REPO
+git clone $forkUrl jsystems-claude-code-2026-12
 ```
 
 ```powershell
-Set-Location COURSE-REPO
+Set-Location jsystems-claude-code-2026-12
 ```
 
 ```powershell
@@ -43,10 +37,10 @@ git switch -c feat/moja-aplikacja
 ```
 
 ```powershell
-codex
+claude
 ```
 
-Każde polecenie jest w osobnym bloku, bo Windows PowerShell 5.1 nie obsługuje `&&`, a długie polecenia łatwo uszkodzić przy wklejaniu. Codex uruchamiasz w katalogu głównym repozytorium. Przejrzyj komunikat zaufania do projektu i zaakceptuj przygotowane repozytorium. Wspólne ustawienia są w `.codex/config.toml`; domyślny profil `course-tools` pozwala edytować projekt i korzystać z sieci, w tym instalować zależności. Zarządzana polityka maszyny może dodatkowo ograniczać dostęp. Zanim dodasz prawdziwy klucz API, przeczytaj sekcję [Granice](#granice).
+Każde polecenie jest w osobnym bloku, bo Windows PowerShell 5.1 nie obsługuje `&&`, a długie polecenia łatwo uszkodzić przy wklejaniu. Claude Code uruchamiasz w katalogu głównym repozytorium. Przejrzyj pytanie o zaufanie do folderu i zaakceptuj przygotowane repozytorium. Wspólne ustawienia projektu są w `.claude/settings.json` (uprawnienia, polecenia Git wymagające zgody) i `.mcp.json` (Context7); instrukcje dla agenta w `AGENTS.md`, który importuje `CLAUDE.md`. Zarządzana polityka maszyny może dodatkowo ograniczać dostęp. Zanim dodasz prawdziwy klucz API, przeczytaj sekcję [Granice](#granice).
 
 ## Biblioteka dodatkowa
 
@@ -60,7 +54,8 @@ Wybierz materiał do zadania:
 
 - **Prompty i planowanie:** [PRD](course-materials/Prompt%20examples/PRD-electronics-returns-complains-app.md), [ADR](course-materials/Prompt%20examples/ADR-generation-typescript-vercel-ai-sdk.md), [plan implementacji](course-materials/Prompt%20examples/Plan-SubAgents-matrix-dependency-map.md), [propozycja skilla planowania](https://github.com/EdukeyTeam/agent-toolbox/pull/28) (otwarty PR).
 - **Konfiguracje agentów:** [ustawienia, uprawnienia, profile i skróty Bash/PowerShell](course-materials/agent-configs/).
-- **Codex na Windows:** [konfiguracja i test działania](course-materials/agent-configs/codex/WINDOWS-QUICKSTART-PL.md), [regresje sandboxa i formularzy pytań](course-materials/Research/codex-sandbox-facts-and-limitations-2026-11-06.md). Po zmianie konfiguracji zrestartuj daemon i zacznij nową sesję, zamiast wznawiać poprzednią.
+- **Claude Code i AI Chat:** [przykłady sub-agentów i ustawień](course-materials/agent-configs/claude/ai-chat-examples.md), [statusline](course-materials/agent-configs/claude/), [headless review w GitHub Actions](course-materials/cicd-headless/claude-code-ai-chat.yml.example).
+- **Porównanie z Codex na Windows:** [konfiguracja i test działania](course-materials/agent-configs/codex/WINDOWS-QUICKSTART-PL.md), [regresje sandboxa i formularzy pytań](course-materials/Research/codex-sandbox-facts-and-limitations-2026-11-06.md). Po zmianie konfiguracji zrestartuj daemon i zacznij nową sesję, zamiast wznawiać poprzednią.
 - **Hooki i zgody:** [ochrona plików i przykłady hooków](course-materials/hooks-example/), [Context7](course-materials/hooks-example/context7/), [permissions a hooki](course-materials/hooks-example/context7/permissions-vs-hooks.md).
 - **CI/CD i code review:** [przegląd przykładów](course-materials/cicd-headless/), [agent review dla różnych CI](course-materials/cicd-headless/agent-review/), [PR-Agent i Qodo](course-materials/cicd-headless/PR-Agent-Qodo/), [Codex i Bitbucket](course-materials/cicd-headless/codex-bitbucket/).
 - **Ćwiczenia i dalsza lektura:** [dane syntetyczne](course-materials/exercise-data/), [workflow agentów i oszczędzanie tokenów](course-materials/Research/agent-workflows-and-token-budget-2026-10-24.md).
@@ -69,8 +64,8 @@ Przykłady są opcjonalne: skopiowanie repozytorium nie instaluje hooków ani pr
 
 ## Granice
 
-Używaj wyłącznie danych syntetycznych. `course-tools` nie blokuje odczytu .env/secrets. Przed dodaniem prawdziwego klucza API przejdź na profil ścisły i sprawdź blokadę na fałszywej wartości w dokładnie docelowym pliku według [instrukcji Windows](course-materials/agent-configs/codex/WINDOWS-QUICKSTART-PL.md#zanim-dodasz-prawdziwy-klucz-api). Serwer z prawdziwym kluczem uruchamiaj z własnego terminala. Do tego czasu używaj modelu testowego bez klucza. Przed przekazaniem kontekstu agentowi sprawdź politykę organizacji i zakres dostępu. Przejrzyj każdy diff, wynik testów i uprawnienia proponowanych narzędzi. Testów nie zmieniaj po to, by ukryć nieukończone zachowanie.
+Używaj wyłącznie danych syntetycznych. `.claude/settings.json` blokuje narzędziu Read odczyt `.env` i `secrets/`, ale reguła uprawnień nie jest granicą bezpieczeństwa: polecenie powłoki może odczytać plik inną drogą. Przed dodaniem prawdziwego klucza API sprawdź blokadę na fałszywej wartości w dokładnie docelowym pliku; mocniejszą kontrolę daje hook z [przykładów hooków](course-materials/hooks-example/). Serwer z prawdziwym kluczem uruchamiaj z własnego terminala. Do tego czasu używaj modelu testowego bez klucza. Przed przekazaniem kontekstu agentowi sprawdź politykę organizacji i zakres dostępu. Przejrzyj każdy diff, wynik testów i uprawnienia proponowanych narzędzi. Testów nie zmieniaj po to, by ukryć nieukończone zachowanie.
 
-Możliwość użycia agenta chmurowego, MCP, CLI i pul AI Credits zależy od planu oraz ustawień organizacji. Agent w IDE i agent chmurowy to osobne środowiska. Funkcje edytora mogą się różnić od CLI i od innych IDE. Polecenia i ustawienia narzędzi szybko się zmieniają, więc sprawdzaj je w aktualnej dokumentacji producenta.
+Możliwość użycia chmury, Desktop, MCP i modeli zależy od konta oraz ustawień organizacji. Używasz własnej subskrypcji Claude albo konta zapewnionego przez organizatora. Agent w IDE i agent chmurowy to osobne środowiska. Funkcje edytora mogą się różnić od CLI i od innych IDE. Polecenia i ustawienia narzędzi szybko się zmieniają, więc sprawdzaj je w aktualnej dokumentacji producenta.
 
 Trener: Łukasz Matuszewski · [LinkedIn](https://www.linkedin.com/in/lukaszmatuszewski/) · [X](https://x.com/mrLumatic)

@@ -4,7 +4,7 @@
 # Usage: bash read-review.sh PR_NUMBER [OWNER/REPO]   (default: the course upstream)
 set -euo pipefail
 pr_number="${1:?Usage: bash read-review.sh PR_NUMBER [OWNER/REPO]}"
-upstream="${2:-COURSE-REPO-OWNER/COURSE-REPO}"
+upstream="${2:-LucasMatuszewski/jsystems-claude-code-2026-12}"
 if [[ ! "$pr_number" =~ ^[1-9][0-9]*$ ]]; then
   printf '%s\n' 'PR number must be a positive integer.' >&2
   exit 2

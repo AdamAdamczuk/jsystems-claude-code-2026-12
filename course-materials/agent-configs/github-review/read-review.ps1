@@ -5,7 +5,7 @@ param(
     [Parameter(Mandatory = $true)]
     [ValidateRange(1, 2147483647)]
     [int]$PrNumber,
-    [string]$Repository = 'COURSE-REPO-OWNER/COURSE-REPO'
+    [string]$Repository = 'LucasMatuszewski/jsystems-claude-code-2026-12'
 )
 $ErrorActionPreference = 'Stop'
 if ($Repository -notmatch '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' -or $Repository -like 'COURSE-REPO-OWNER/*') {

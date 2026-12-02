@@ -12,7 +12,7 @@ Repozytorium uczestnika szkolenia JSystems (2-4.12.2026, online, 09:00-16:00). P
 
 Głównym narzędziem warsztatu jest **Claude Code CLI** na przygotowanych maszynach Windows Server 2025 (8 vCPU, 16 GB RAM, PowerShell 7). Claude Desktop i Claude Code w przeglądarce omawiamy jako pozostałe tryby pracy; Codex i Copilot służą wyłącznie porównaniom. Możesz pracować w swoim stosie (np. Java, C# / .NET, Python, SQL); przykład prowadzącego powstaje w TypeScript.
 
-Głównym projektem jest **AI Chat**: backend TypeScript z Vercel AI SDK, streaming odpowiedzi i frontend React z `useChat`, rozwijany według PRD uzgodnionego podczas zajęć. Możesz też pracować nad własnym pomysłem, stosując ten sam proces. Po PRD omów architekturę i biblioteki, zapisz decyzje w ADR, ułóż plan i zależności zadań, a potem implementuj, testuj i przeglądaj zmiany przed utworzeniem PR. Przykładowy prompt PRD w `course-materials/` nie zastępuje dokumentu poprawionego z grupą.
+Głównym projektem jest **AI Chat**: backend TypeScript z Vercel AI SDK, streaming odpowiedzi i frontend React z `useChat`, rozwijany według PRD uzgodnionego podczas zajęć. Możesz też pracować nad własnym pomysłem, stosując ten sam proces. Po PRD omów architekturę i biblioteki, zapisz decyzje w ADR, ułóż plan i zależności zadań, a potem implementuj, testuj i przeglądaj zmiany przed utworzeniem PR. Prompt PRD w bibliotece promptów nie zastępuje dokumentu poprawionego z grupą.
 
 Zajęcia: 09:00-16:00 czasu polskiego (Europe/Warsaw), online przez Zoom. [Przygotowanie do zajęć](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/preflight.html). [Prompty AI Chat](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/prompty.html) zawierają pełne zadania. Przykłady specjalistów w [bibliotece konfiguracji](course-materials/agent-configs/claude/ai-chat-examples.md) są nieaktywne; własne definicje powstaną podczas ćwiczenia z sub-agentami. Kod aplikacji, PRD i ADR tworzymy na zajęciach, nie są gotowym rozwiązaniem w tym repozytorium.
 
@@ -40,7 +40,7 @@ git switch -c feat/moja-aplikacja
 claude
 ```
 
-Każde polecenie jest w osobnym bloku, bo Windows PowerShell 5.1 nie obsługuje `&&`, a długie polecenia łatwo uszkodzić przy wklejaniu. Claude Code uruchamiasz w katalogu głównym repozytorium. Przejrzyj pytanie o zaufanie do folderu i zaakceptuj przygotowane repozytorium. Wspólne ustawienia projektu są w `.claude/settings.json` (uprawnienia, polecenia Git wymagające zgody) i `.mcp.json` (Context7); instrukcje dla agenta w `AGENTS.md`, który importuje `CLAUDE.md`. Zarządzana polityka maszyny może dodatkowo ograniczać dostęp. Zanim dodasz prawdziwy klucz API, przeczytaj sekcję [Granice](#granice).
+Każde polecenie jest w osobnym bloku, bo Windows PowerShell 5.1 nie obsługuje `&&`, a długie polecenia łatwo uszkodzić przy wklejaniu. Claude Code uruchamiasz w katalogu głównym repozytorium. Przejrzyj pytanie o zaufanie do folderu i zaakceptuj przygotowane repozytorium. Wspólne ustawienia projektu są w `.claude/settings.json` (uprawnienia, polecenia Git wymagające zgody) i `.mcp.json` (Context7); instrukcje dla agenta w `AGENTS.md`, importowanym przez `CLAUDE.md`. Zarządzana polityka maszyny może dodatkowo ograniczać dostęp. Zanim dodasz prawdziwy klucz API, przeczytaj sekcję [Granice](#granice).
 
 ## Biblioteka dodatkowa
 

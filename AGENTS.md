@@ -74,7 +74,7 @@ Use **the Playwright CLI** to drive the real running app like a human tester:
 
 1. Start the app with its verified project command and open it in the browser. Record successful startup separately from compilation and test execution.
 2. Take a screenshot of every screen you touched.
-3. Exercise the real flow end-to-end by hand: fill the form, upload the image, submit, follow the navigation to the chat, send a message - whatever the changed scope covers.
+3. Exercise the real flow end-to-end by hand: type a message, submit, watch the streamed response, send a follow-up, trigger an error state - whatever the changed scope covers.
 4. Verify the flow actually works: correct navigation, correct data displayed, no console errors, Polish UI text.
 5. **Compare your screenshots against the brand reference** (`assets/homepage.png` + `docs/design-guidelines.md` tokens): colors, typography, spacing, button styles and logo placement must match the application's agreed brand reference.
 6. Report what you validated (steps + screenshots) in your task summary. If anything looks or behaves wrong, fix it before committing.
@@ -95,7 +95,7 @@ Verify only the scope relevant to your change. If the change affects runtime beh
 **Env Vars:** See `.env.example`. Configure only the provider chosen in the ADR (OpenRouter or Anthropic); credentials remain server-side. The CLI subscription and application API credentials are separate.
 
 ### Sub-agents
-- Prefer ad hoc subagents for one-off work. Reuse a named role only after checking its model and permissions; add a short custom definition (for example under `.codex/agents/`) only for a recurring need. The starting repository has no active custom roles.
+- Prefer ad hoc subagents for one-off work. Reuse a named role only after checking its model and permissions; add a short custom definition (for example under `.claude/agents/`) only for a recurring need. The starting repository has no active custom roles.
 - Delegate bounded tasks with explicit dependencies and disjoint file ownership. The coordinating agent reviews diffs and verification evidence before committing.
 
 ### Commit Rules

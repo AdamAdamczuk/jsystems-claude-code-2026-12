@@ -6,8 +6,8 @@ Wersja sprawdzona: Claude Code 2.1.302, 18.10.2026. Narzędzie delegowania nazyw
 
 Zadania BE i FE mogą ruszyć po ustaleniu kontraktu streamingu. QA może równolegle przygotować scenariusze, lecz uruchamia E2E dopiero na połączonej, działającej aplikacji. Raport subagenta sprawdza agent główny i człowiek. Zagnieżdżona delegacja zależy od wersji i konfiguracji; przykłady nie udostępniają narzędzia `Agent`.
 
-Aktywne `.mcp.json` używa na Linuxie `npx` bez `cmd /c`. Context7 może wymagać konta lub klucza po wykorzystaniu dostępu publicznego; klucz ustaw lokalnie, nigdy w commicie. Playwright MCP wymaga przeglądarki Chrome na VM. Przy pierwszym uruchomieniu zaakceptuj wyłącznie zaufane serwery w `/mcp`.
+Aktywne `.mcp.json` łączy się z Context7 przez HTTP, a Playwright MCP uruchamia na Windows przez `cmd /c npx` (domyślnie `"enabled": false`). Context7 może wymagać konta lub klucza po wykorzystaniu dostępu publicznego; klucz ustaw lokalnie, nigdy w commicie. Playwright MCP wymaga przeglądarki Chrome na VM. Przy pierwszym uruchomieniu zaakceptuj wyłącznie zaufane serwery w `/mcp`.
 
-Historyczny hook bezpieczeństwa Maven zachowano w `hooks/maven-security.settings.json`. Nie jest aktywny w projekcie TypeScript. Przykłady hooków blokujących sekrety pozostają w `course-materials/hooks-example/`; przejrzyj skrypt i scal wybrane wpisy z własnymi ustawieniami.
+Hook bezpieczeństwa Maven jest aktywny w `.claude/settings.json` i uruchamia się tylko przy edycji `pom.xml`; jego kopia jest w `hooks/maven-security.settings.json`. Przykłady hooków blokujących sekrety pozostają w `course-materials/hooks-example/`; przejrzyj skrypt i scal wybrane wpisy z własnymi ustawieniami.
 
 Źródła: [Subagents](https://code.claude.com/docs/en/sub-agents), [MCP](https://code.claude.com/docs/en/mcp), [Settings](https://code.claude.com/docs/en/settings), [Hooks](https://code.claude.com/docs/en/hooks).

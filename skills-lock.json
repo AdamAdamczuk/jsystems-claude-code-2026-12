@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "course-coach": {
+      "source": "EdukeyTeam/agent-toolbox",
+      "commit": "0e8b1a7d7e26dab61e3973a07882999eb3f890b8",
+      "sourceType": "github",
+      "skillPath": "skills/course-coach/SKILL.md",
+      "computedHash": "36d4e9f002a4398f01adf771baf852a708d20a4135d90ff1d6284f61ee5d4bc4"
+    }
+  }
+}

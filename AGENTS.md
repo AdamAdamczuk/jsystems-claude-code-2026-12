@@ -10,10 +10,10 @@ Chat in Polish unless the user asks for another language. Repository documentati
 
 **Course chat publication exception:** when the trainer publishes reviewed meeting chat archives or summaries (for example Zoom chats in `course-materials/zoom-summary-chat-history/`), they are authorized. They are prepared with the trainer's `zoom-notes` privacy workflow: private messages are excluded and only cleared text and images enter Git. Participant abbreviations are pseudonymisation, not anonymity. This exception covers only those archives; it does not authorize publishing other participant data, and application code, tests and exercises stay synthetic-only.
 
-**Key docs** (created during the course — load only when in doubt):
-- `docs/PRD.md` — product requirements and acceptance criteria
-- `docs/ADR/` — Architecture Decision Records
-- `docs/design-guidelines.md` — design system and tokens
+**Key docs** (created during the course - load only when in doubt):
+- `docs/PRD.md` - product requirements and acceptance criteria
+- `docs/ADR/` - Architecture Decision Records
+- `docs/design-guidelines.md` - design system and tokens
 
 ---
 
@@ -56,9 +56,9 @@ For every feature and bug fix:
 4. Implement the minimum code needed to make them pass.
 5. Run the full verification suite for the changed scope.
 6. Refactor only while tests stay green.
-7. **Manually validate the running application** (see Manual QA below). Automated tests — especially E2E — can produce false passes; a task is not done until the real app has been exercised by hand.
+7. **Manually validate the running application** (see Manual QA below). Automated tests - especially E2E - can produce false passes; a task is not done until the real app has been exercised by hand.
 
-If the area has no suitable test infrastructure yet, add it as part of the task — do not silently skip tests.
+If the area has no suitable test infrastructure yet, add it as part of the task - do not silently skip tests.
 
 Before creating or refreshing a unit/integration mock of an endpoint or database, make a fresh real request/query in an authorized local/test environment using synthetic data. Save the complete response verbatim (HTTP status, headers and body, or database result rows and type/schema information) and derive the mock from that capture, not from documentation that may be stale. Use a response containing no secrets; record its date, target, request/query and relevant service version without credentials. If a safe capture cannot be obtained, report the missing prerequisite instead of inventing a response shape.
 
@@ -74,7 +74,7 @@ Use **the Playwright CLI** to drive the real running app like a human tester:
 
 1. Start the app with its verified project command and open it in the browser. Record successful startup separately from compilation and test execution.
 2. Take a screenshot of every screen you touched.
-3. Exercise the real flow end-to-end by hand: fill the form, upload the image, submit, follow the navigation to the chat, send a message — whatever the changed scope covers.
+3. Exercise the real flow end-to-end by hand: fill the form, upload the image, submit, follow the navigation to the chat, send a message - whatever the changed scope covers.
 4. Verify the flow actually works: correct navigation, correct data displayed, no console errors, Polish UI text.
 5. **Compare your screenshots against the brand reference** (`assets/homepage.png` + `docs/design-guidelines.md` tokens): colors, typography, spacing, button styles and logo placement must match the application's agreed brand reference.
 6. Report what you validated (steps + screenshots) in your task summary. If anything looks or behaves wrong, fix it before committing.

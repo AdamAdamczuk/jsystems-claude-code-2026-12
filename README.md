@@ -52,7 +52,7 @@ Mapę całej biblioteki znajdziesz w [przewodniku po materiałach](course-materi
 
 Wybierz materiał do zadania:
 
-- **Prompty i planowanie:** [PRD](course-materials/Prompt%20examples/PRD-electronics-returns-complains-app.md), [ADR](course-materials/Prompt%20examples/ADR-generation-typescript-vercel-ai-sdk.md), [plan implementacji](course-materials/Prompt%20examples/Plan-SubAgents-matrix-dependency-map.md), [propozycja skilla planowania](https://github.com/EdukeyTeam/agent-toolbox/pull/28) (otwarty PR).
+- **Prompty i planowanie:** [PRD AI Chat](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/prompty.html#P01-prd-serwis), [ADR TypeScript](course-materials/Prompt%20examples/ADR-generation-typescript-vercel-ai-sdk.md), [ADR Java](course-materials/Prompt%20examples/ADR-generation-java-openai-sdk-angular-material.md), [plan implementacji](course-materials/Prompt%20examples/Plan-SubAgents-matrix-dependency-map.md), [propozycja skilla planowania](https://github.com/EdukeyTeam/agent-toolbox/pull/28) (otwarty PR).
 - **Konfiguracje agentów:** [ustawienia, uprawnienia, profile i skróty Bash/PowerShell](course-materials/agent-configs/).
 - **Claude Code i AI Chat:** [przykłady sub-agentów i ustawień](course-materials/agent-configs/claude/ai-chat-examples.md), [statusline](course-materials/agent-configs/claude/), [headless review w GitHub Actions](course-materials/cicd-headless/claude-code-ai-chat.yml.example).
 - **Porównanie z Codex na Windows:** [konfiguracja i test działania](course-materials/agent-configs/codex/WINDOWS-QUICKSTART-PL.md), [regresje sandboxa i formularzy pytań](course-materials/Research/codex-sandbox-facts-and-limitations-2026-11-06.md). Po zmianie konfiguracji zrestartuj daemon i zacznij nową sesję, zamiast wznawiać poprzednią.

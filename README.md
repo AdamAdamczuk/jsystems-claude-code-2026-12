@@ -3,6 +3,7 @@
 ## Po pierwszym dniu (2.12)
 
 **Czat i slajdy**
+- [Podsumowanie - dzień 1](course-materials/zoom-summary-chat-history/day-1-summary.md)
 - [Historia czatu - dzień 1](course-materials/zoom-summary-chat-history/day-1-chat-history.md)
 - [Jak działają LLM i aplikacje agentowe](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/Prezentacja_01b_Jak_dzialaja_LLM.html)
 - [Trendy w AI](https://devpowers.com/szkolenia/jsystems/claude-code-2026-12/Prezentacja_02_Podstawy_AI.html)

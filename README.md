@@ -1,6 +1,6 @@
-# COURSE-NAME (COURSE-ORGANIZER)
+# Claude Code - od zera do zespołu agentów AI (JSystems)
 
-**Materiały szkoleniowe: [devpowers.com/szkolenia/COURSE-SITE](https://devpowers.com/szkolenia/COURSE-SITE/)**
+**Materiały szkoleniowe: [devpowers.com/szkolenia/jsystems/claude-code-2026-10](https://devpowers.com/szkolenia/jsystems/claude-code-2026-10/)**
 
 - [Zakres i wszystkie materiały](https://devpowers.com/szkolenia/COURSE-SITE/index.html#prezentacje)
 - [Slajdy](https://devpowers.com/szkolenia/COURSE-SITE/index.html#prezentacje)
@@ -10,9 +10,17 @@
 
 Repozytorium uczestnika szkolenia COURSE-ORGANIZER (COURSE-DATES, online, COURSE-HOURS). Przerwy w godzinach COURSE-BREAKS. W czasie szkolenia (COURSE-DURATION) przechodzimy pełny cykl wytwarzania oprogramowania z agentami AI: od pomysłu i wymagań (PRD), przez decyzje architektoniczne (ADR), plan, implementację i testy, po code review, bezpieczeństwo i CI/CD.
 
-Głównym agentem warsztatu jest **OpenAI Codex CLI**, a te same koncepcje pokazujemy także w **Claude Code** i **GitHub Copilot**. Możesz pracować w swoim stosie (np. C# / .NET, Java, Python); przykład prowadzącego powstaje w TypeScript.
+Głównym narzędziem warsztatu jest **Claude Code CLI** na przygotowanych maszynach Ubuntu Linux (8 GB RAM, 4 rdzenie). Claude Desktop i Claude Code w przeglądarce omawiamy jako pozostałe tryby pracy; Codex i Copilot służą wyłącznie porównaniom. Możesz pracować w swoim stosie (np. C# / .NET, Java, Python); przykład prowadzącego powstaje w TypeScript.
 
-Głównym projektem grupy jest aplikacja do obsługi zwrotów i reklamacji elektroniki, rozwijana według PRD uzgodnionego podczas zajęć. Możesz też pracować nad własnym pomysłem, stosując ten sam proces. Po PRD omów architekturę i biblioteki, zapisz decyzje w ADR, ułóż plan i zależności zadań, a potem implementuj, testuj i przeglądaj zmiany przed utworzeniem PR. Przykładowy prompt PRD w `course-materials/` nie zastępuje dokumentu poprawionego z grupą.
+Głównym projektem jest **AI Chat**: backend TypeScript z Vercel AI SDK, streaming odpowiedzi i frontend React z `useChat`, rozwijany według PRD uzgodnionego podczas zajęć. Możesz też pracować nad własnym pomysłem, stosując ten sam proces. Po PRD omów architekturę i biblioteki, zapisz decyzje w ADR, ułóż plan i zależności zadań, a potem implementuj, testuj i przeglądaj zmiany przed utworzeniem PR. Przykładowy prompt PRD w `course-materials/` nie zastępuje dokumentu poprawionego z grupą.
+
+## Trzy dni pracy nad AI Chat
+
+1. 19.10: środowisko, tryby Claude Code, kontekst i instrukcje, PRD, ADR i szkielet AI Chat.
+2. 20.10: MCP, Skills, własne definicje `be-developer`, `fe-developer`, `qa-engineer`, TDD oraz integracja streamingu z UI.
+3. 21.10: praca równoległa w worktrees, testy E2E, review, Claude Code w chmurze i tryb `-p` w GitHub Actions.
+
+Zajęcia: 09:00-16:00 Europe/Warsaw, online przez Zoom. [Przygotowanie do zajęć](https://devpowers.com/szkolenia/jsystems/claude-code-2026-10/preflight.html). [Prompty AI Chat](https://devpowers.com/szkolenia/jsystems/claude-code-2026-10/prompty.html) zawierają pełne zadania. Przykłady specjalistów w [bibliotece konfiguracji](course-materials/agent-configs/claude/ai-chat-examples.md) są nieaktywne; własne definicje powstaną podczas modułu 2.3. Kod aplikacji, PRD i ADR tworzymy na zajęciach, nie są gotowym rozwiązaniem w tym repozytorium.
 
 ## Start na Windows
 

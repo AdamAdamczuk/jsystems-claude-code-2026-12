@@ -1,7 +1,3 @@
-> UWAGA: to opcjonalny przykład-zalążek do ćwiczenia PRD na żywo, wariant z danymi i modelem
-> decyzyjnym. NIE nadpisuje decyzji grupy - PRD tworzony na kursie (docs/PRD.md) jest jedynym
-> wiążącym.
->
 > Trzy warianty PRD tej samej aplikacji:
 > - [PRD-electronics-returns-complains-app.md](PRD-electronics-returns-complains-app.md) - podstawowy: formularz, zdjęcie, decyzja LLM, czat.
 > - **Ten plik** - ta sama ścieżka użytkownika, ale decyzja oparta na danych z `course-materials/exercise-data/` (zamówienia, historia klienta, karty produktów) i trójwarstwowa: reguły w kodzie -> model decyzyjny Jev -> LLM. Dodatkowo panel analityczny SQL dla kierownika serwisu.

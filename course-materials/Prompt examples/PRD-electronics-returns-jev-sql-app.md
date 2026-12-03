@@ -1,3 +1,5 @@
+> Przykładowy brief: symuluje opis funkcjonalności aplikacji od klienta albo nasz własny pomysł na aplikację. Wklej go do `/write-prd`.
+
 > Trzy warianty PRD tej samej aplikacji:
 > - [PRD-electronics-returns-complains-app.md](PRD-electronics-returns-complains-app.md) - podstawowy: formularz, zdjęcie, decyzja LLM, czat.
 > - **Ten plik** - ta sama ścieżka użytkownika, ale decyzja oparta na danych z `course-materials/exercise-data/` (zamówienia, historia klienta, karty produktów) i trójwarstwowa: reguły w kodzie -> model decyzyjny Jev -> LLM. Dodatkowo panel analityczny SQL dla kierownika serwisu.
